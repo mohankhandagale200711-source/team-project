@@ -1,2 +1,3 @@
 # team-project
-Alone we can do so little; together we can do so much.
+First, solve the problem. Then, write the code.
+auther- mohan khandagale
